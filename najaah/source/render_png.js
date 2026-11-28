@@ -6,7 +6,7 @@ const path = require('path');
 
 (async () => {
   const dir = __dirname;
-  const outDir = path.join(dir, 'png');
+  const outDir = path.join(dir, '..');
   fs.mkdirSync(outDir, { recursive: true });
   const browser = await chromium.launch();
   for (const file of fs.readdirSync(dir).filter(f => f.endsWith('.svg'))) {

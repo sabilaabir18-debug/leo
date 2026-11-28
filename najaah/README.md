@@ -1,16 +1,25 @@
-# Success Visa — logo files
+# Success Visa / نجاح — Logo
 
-Vector logo rebuilt from scratch as SVG shapes. All text is converted to outlines, so it looks the same on every device with no fonts needed.
+## Main logo
+![Success Visa logo](success-visa-logo.png)
 
-| File | Use it for |
+## On dark background
+![Success Visa logo on dark](success-visa-logo-on-dark.png)
+
+## Profile picture icon
+![Success Visa icon](success-visa-icon.png)
+
+## Files in this folder
+
+| Image | Use it for |
 |---|---|
-| `success-visa-logo.svg` | Master logo, white background (send this to printers and designers) |
-| `success-visa-logo-transparent.svg` | Placing on photos, flyers, websites |
-| `success-visa-logo-on-dark.svg` | Dark backgrounds |
-| `success-visa-logo-white.svg` | All-white version for dark photos, video watermark |
-| `success-visa-icon.svg` | Profile pictures (Instagram, Facebook, WhatsApp), favicon |
-| `png/*.png` | Ready-to-upload images: 1080px and 3000px (`@3000`) |
+| `success-visa-logo.png` | Main logo, white background |
+| `success-visa-logo-transparent.png` | Flyers, photos, website (no background) |
+| `success-visa-logo-on-dark.png` | Dark backgrounds |
+| `success-visa-logo-white.png` | All-white version, video watermark |
+| `success-visa-icon.png` | Instagram / Facebook / WhatsApp profile picture |
 
-Colors: red `#C3141B`, black `#111111`. Fonts: Inter Bold (English), Noto Naskh Arabic Bold (Arabic), both open-source (SIL OFL).
+Files ending in `@3000` are the same images at 3000px for printing.
+The `source/` folder holds the vector SVG master files (send to printers and designers).
 
-Rebuild: `python3 build_logo.py && node render_png.js`
+Colors: red `#C3141B`, black `#111111`.
